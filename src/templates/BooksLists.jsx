@@ -1,8 +1,6 @@
-import Books from "../data/Books.json"
 import BookCard from "../modules/BookCard"
-function BooksLists({favorites , setFavorites}) {
-    const {books} = Books
-  console.log(books)
+function BooksLists({books , favorites , setFavorites}) {
+
   return (
     <div>
         {books.map((book , index) => (
