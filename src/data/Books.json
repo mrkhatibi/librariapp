@@ -1,0 +1,311 @@
+
+
+{
+  "numFound": 40,
+  "books": [
+    {
+      "title": "The Great Gatsby",
+      "author_name": ["F. Scott Fitzgerald"],
+      "first_publish_year": 1925,
+      "isbn": ["9780743273565"],
+      "subject": ["Classic", "American literature"],
+      "cover_i": 542123
+    },
+    {
+      "title": "To Kill a Mockingbird",
+      "author_name": ["Harper Lee"],
+      "first_publish_year": 1960,
+      "isbn": ["9780061120084"],
+      "subject": ["Classic", "Civil rights"],
+      "cover_i": 875421
+    },
+    {
+      "title": "1984",
+      "author_name": ["George Orwell"],
+      "first_publish_year": 1949,
+      "isbn": ["9780451524935"],
+      "subject": ["Dystopia", "Politics"],
+      "cover_i": 542111
+    },
+    {
+      "title": "Brave New World",
+      "author_name": ["Aldous Huxley"],
+      "first_publish_year": 1932,
+      "isbn": ["9780060850524"],
+      "subject": ["Dystopia", "Science fiction"],
+      "cover_i": 324551
+    },
+    {
+      "title": "Moby Dick",
+      "author_name": ["Herman Melville"],
+      "first_publish_year": 1851,
+      "isbn": ["9780142437247"],
+      "subject": ["Adventure", "Classic"],
+      "cover_i": 654782
+    },
+    {
+      "title": "Pride and Prejudice",
+      "author_name": ["Jane Austen"],
+      "first_publish_year": 1813,
+      "isbn": ["9780141439518"],
+      "subject": ["Romance", "Classic"],
+      "cover_i": 321478
+    },
+    {
+      "title": "War and Peace",
+      "author_name": ["Leo Tolstoy"],
+      "first_publish_year": 1869,
+      "isbn": ["9780199232765"],
+      "subject": ["History", "Classic"],
+      "cover_i": 222444
+    },
+    {
+      "title": "Crime and Punishment",
+      "author_name": ["Fyodor Dostoevsky"],
+      "first_publish_year": 1866,
+      "isbn": ["9780486415871"],
+      "subject": ["Psychology", "Classic"],
+      "cover_i": 874552
+    },
+    {
+      "title": "The Catcher in the Rye",
+      "author_name": ["J. D. Salinger"],
+      "first_publish_year": 1951,
+      "isbn": ["9780316769488"],
+      "subject": ["Classic", "Coming of age"],
+      "cover_i": 985471
+    },
+    {
+      "title": "The Hobbit",
+      "author_name": ["J. R. R. Tolkien"],
+      "first_publish_year": 1937,
+      "isbn": ["9780547928227"],
+      "subject": ["Fantasy", "Adventure"],
+      "cover_i": 654789
+    },
+    {
+      "title": "The Lord of the Rings",
+      "author_name": ["J. R. R. Tolkien"],
+      "first_publish_year": 1954,
+      "isbn": ["9780618640157"],
+      "subject": ["Fantasy", "Epic"],
+      "cover_i": 654790
+    },
+    {
+      "title": "Harry Potter and the Sorcerer's Stone",
+      "author_name": ["J. K. Rowling"],
+      "first_publish_year": 1997,
+      "isbn": ["9780590353427"],
+      "subject": ["Fantasy", "Magic"],
+      "cover_i": 432111
+    },
+    {
+      "title": "Harry Potter and the Chamber of Secrets",
+      "author_name": ["J. K. Rowling"],
+      "first_publish_year": 1998,
+      "isbn": ["9780439064873"],
+      "subject": ["Fantasy", "Magic"],
+      "cover_i": 432112
+    },
+    {
+      "title": "Harry Potter and the Prisoner of Azkaban",
+      "author_name": ["J. K. Rowling"],
+      "first_publish_year": 1999,
+      "isbn": ["9780439136365"],
+      "subject": ["Fantasy", "Magic"],
+      "cover_i": 432113
+    },
+    {
+      "title": "Harry Potter and the Goblet of Fire",
+      "author_name": ["J. K. Rowling"],
+      "first_publish_year": 2000,
+      "isbn": ["9780439139601"],
+      "subject": ["Fantasy", "Magic"],
+      "cover_i": 432114
+    },
+    {
+      "title": "Harry Potter and the Order of the Phoenix",
+      "author_name": ["J. K. Rowling"],
+      "first_publish_year": 2003,
+      "isbn": ["9780439358071"],
+      "subject": ["Fantasy", "Magic"],
+      "cover_i": 432115
+    },
+    {
+      "title": "Harry Potter and the Half-Blood Prince",
+      "author_name": ["J. K. Rowling"],
+      "first_publish_year": 2005,
+      "isbn": ["9780439785969"],
+      "subject": ["Fantasy", "Magic"],
+      "cover_i": 432116
+    },
+    {
+      "title": "Harry Potter and the Deathly Hallows",
+      "author_name": ["J. K. Rowling"],
+      "first_publish_year": 2007,
+      "isbn": ["9780545010221"],
+      "subject": ["Fantasy", "Magic"],
+      "cover_i": 432117
+    },
+    {
+      "title": "The Da Vinci Code",
+      "author_name": ["Dan Brown"],
+      "first_publish_year": 2003,
+      "isbn": ["9780307474278"],
+      "subject": ["Thriller", "Mystery"],
+      "cover_i": 987654
+    },
+    {
+      "title": "Angels & Demons",
+      "author_name": ["Dan Brown"],
+      "first_publish_year": 2000,
+      "isbn": ["9780671027360"],
+      "subject": ["Thriller", "Mystery"],
+      "cover_i": 987655
+    },
+    {
+      "title": "Inferno",
+      "author_name": ["Dan Brown"],
+      "first_publish_year": 2013,
+      "isbn": ["9780804172264"],
+      "subject": ["Thriller", "Mystery"],
+      "cover_i": 987656
+    },
+    {
+      "title": "Digital Fortress",
+      "author_name": ["Dan Brown"],
+      "first_publish_year": 1998,
+      "isbn": ["9780312944926"],
+      "subject": ["Thriller", "Technology"],
+      "cover_i": 987657
+    },
+    {
+      "title": "Deception Point",
+      "author_name": ["Dan Brown"],
+      "first_publish_year": 2001,
+      "isbn": ["9780743497466"],
+      "subject": ["Thriller", "Conspiracy"],
+      "cover_i": 987658
+    },
+    {
+      "title": "The Alchemist",
+      "author_name": ["Paulo Coelho"],
+      "first_publish_year": 1988,
+      "isbn": ["9780061122415"],
+      "subject": ["Philosophy", "Adventure"],
+      "cover_i": 741852
+    },
+    {
+      "title": "Veronika Decides to Die",
+      "author_name": ["Paulo Coelho"],
+      "first_publish_year": 1998,
+      "isbn": ["9780061124266"],
+      "subject": ["Psychology", "Drama"],
+      "cover_i": 741853
+    },
+    {
+      "title": "Eleven Minutes",
+      "author_name": ["Paulo Coelho"],
+      "first_publish_year": 2003,
+      "isbn": ["9780060589288"],
+      "subject": ["Romance", "Drama"],
+      "cover_i": 741854
+    },
+    {
+      "title": "The Pilgrimage",
+      "author_name": ["Paulo Coelho"],
+      "first_publish_year": 1987,
+      "isbn": ["9780061687457"],
+      "subject": ["Adventure", "Spiritual"],
+      "cover_i": 741855
+    },
+    {
+      "title": "By the River Piedra I Sat Down and Wept",
+      "author_name": ["Paulo Coelho"],
+      "first_publish_year": 1994,
+      "isbn": ["9780061122095"],
+      "subject": ["Romance", "Spiritual"],
+      "cover_i": 741856
+    },
+    {
+      "title": "The Kite Runner",
+      "author_name": ["Khaled Hosseini"],
+      "first_publish_year": 2003,
+      "isbn": ["9781594631931"],
+      "subject": ["Drama", "Afghanistan"],
+      "cover_i": 963258
+    },
+    {
+      "title": "A Thousand Splendid Suns",
+      "author_name": ["Khaled Hosseini"],
+      "first_publish_year": 2007,
+      "isbn": ["9781594483851"],
+      "subject": ["Drama", "Afghanistan"],
+      "cover_i": 963259
+    },
+    {
+      "title": "And the Mountains Echoed",
+      "author_name": ["Khaled Hosseini"],
+      "first_publish_year": 2013,
+      "isbn": ["9781594632389"],
+      "subject": ["Drama", "Afghanistan"],
+      "cover_i": 963260
+    },
+    {
+      "title": "Sapiens: A Brief History of Humankind",
+      "author_name": ["Yuval Noah Harari"],
+      "first_publish_year": 2011,
+      "isbn": ["9780062316097"],
+      "subject": ["History", "Anthropology"],
+      "cover_i": 159357
+    },
+    {
+      "title": "Homo Deus: A Brief History of Tomorrow",
+      "author_name": ["Yuval Noah Harari"],
+      "first_publish_year": 2015,
+      "isbn": ["9780062464316"],
+      "subject": ["Future", "Philosophy"],
+      "cover_i": 159358
+    },
+    {
+      "title": "21 Lessons for the 21st Century",
+      "author_name": ["Yuval Noah Harari"],
+      "first_publish_year": 2018,
+      "isbn": ["9780525512172"],
+      "subject": ["Politics", "Philosophy"],
+      "cover_i": 159359
+    },
+    {
+      "title": "The Silent Patient",
+      "author_name": ["Alex Michaelides"],
+      "first_publish_year": 2019,
+      "isbn": ["9781250301697"],
+      "subject": ["Thriller", "Psychology"],
+      "cover_i": 753951
+    },
+    {
+      "title": "The Midnight Library",
+      "author_name": ["Matt Haig"],
+      "first_publish_year": 2020,
+      "isbn": ["9780525559474"],
+      "subject": ["Fiction", "Fantasy"],
+      "cover_i": 753952
+    },
+    {
+      "title": "Project Hail Mary",
+      "author_name": ["Andy Weir"],
+      "first_publish_year": 2021,
+      "isbn": ["9780593135204"],
+      "subject": ["Science fiction", "Adventure"],
+      "cover_i": 753953
+    },
+    {
+      "title": "The Martian",
+      "author_name": ["Andy Weir"],
+      "first_publish_year": 2011,
+      "isbn": ["9780553418026"],
+      "subject": ["Science fiction", "Survival"],
+      "cover_i": 753954
+    }
+  ]
+}

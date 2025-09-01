@@ -1,0 +1,13 @@
+
+.containerWithFav {
+     display: grid;
+    grid-template-columns:3fr 1.5fr;
+}
+
+
+@media (max-width : 800px) {
+    .containerWithFav {
+     display: grid;
+    grid-template-columns:1fr;
+}
+}
